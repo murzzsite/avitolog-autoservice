@@ -143,7 +143,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:.98;text-wrap:balanc
 .self__col ul{list-style:none;display:grid;gap:20px}
 .self__col li{font-size:clamp(17px,1.5vw,20px);line-height:1.4}
 .self__col--you li{text-decoration:line-through;text-decoration-color:var(--blue);text-decoration-thickness:2px;text-decoration:none}
-.self__col--you li::before{content:'—';margin-right:12px;color:var(--ink2)}
+.self__col--you li::before{content:'-';margin-right:12px;color:var(--ink2)}
 .self__col--we li::before{content:'';display:inline-block;width:12px;height:12px;background:var(--lift);margin-right:14px}
 
 /* ---------- price ---------- */
